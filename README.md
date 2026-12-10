@@ -2,8 +2,8 @@
 <h3 align="center">🚀 .NET Full Stack Developer | C# | ASP.NET Core | React.js | ERP & Hardware Integration</h3>
 
 <p align="center">
-  <a href="https://github.com/mayur832001">
-    <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github" />
+  <a href="https://github.com/mayur8320001">
+    <img src="https://img.shields.io/github/followers/mayur8320001?style=for-the-badge&logo=github" />
   </a>
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
